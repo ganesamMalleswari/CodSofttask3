@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farm to Fork - Fresh Every Time</title>
+</head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+   
+
+
+<body>
+      <nav id="navbar">
+        <h3>Farm to Fork</h3>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#About Us">About us</a></li>
+            <li><a href="#Services">Service</a></li>
+            <li><a href="#Contact">Contact</a></li>
+
+        </ul>
+    </nav>
+    <!--Home-->
+   
+
+        <main id="home">
+        <div class="hero-container">
+            <div class="content-left">
+        <h2>“From Farm to Fork Fresh Every Time”</h2>
+        <p>Every dish tells a story of freshness, care, and a journey that begins in the soil and ends on your plate.</p>
+        <a href="#Services" class="btn btn-primary">View Services</a>
+</div>
+    
+    <div class="content-right">
+                <img src="/image/Home.jpg" alt="Restaurant dining experience">
+            </div>
+        </div>
+    </main>
+    <!---About us-->
+    <div id="About Us">  <section  class="about-section">
+    
+    <div class="about-text">
+      <h2>About Us</h2>
+      <p>
+        At <strong>Farm to Fork</strong>, we believe that great food starts with great ingredients. Our journey begins in the fields—where fresh, seasonal produce is grown with care—and ends at your table, bursting with flavor and goodness.
+      </p>
+      <p>
+        <em><span style="color: blue;">“From Farm to Fork, Fresh Every Time”</span></em> isn’t just our tagline—it’s our promise. Every dish we serve is crafted using locally sourced vegetables, grains, and meats, ensuring peak freshness and supporting our community’s farmers.
+      </p>
+      <p>
+        Whether you're craving a hearty meal or a light bite, our menu celebrates nature’s bounty with wholesome recipes, vibrant flavors, and a touch of rustic charm. Step into our kitchen and taste the difference that freshness makes.
+      </p>
+    </div>
+
+    <div class="about-image">
+      <img src="/image/lifestyle-scene-from-community-showing-care-support-from-people.jpg" alt="Farm to Fork freshness">
+    </div>
+    </div>
+    </div>
+  </section>
+
+  <!--Services-->
+<section id="Services" class="services-section">
+    <h2>🍽️ Our Services</h2>
+
+    <div class="filter-buttons">
+        <button onclick="filterItems('all', this)" class="filter-btn active">All</button>
+        <button onclick="filterItems('salad', this)" class="filter-btn">Salads</button>
+        <button onclick="filterItems('juice', this)" class="filter-btn">Juices</button>
+        <button onclick="filterItems('smoothie', this)" class="filter-btn">Smoothies</button>
+    </div>
+
+    <div class="services-grid" id="servicesGrid">
+    
+        <div class="service-item" data-category="salad">
+            <div class="dish-header">
+                <div class="dish-info">
+                    <img src="/image/seasonal-vegetable-salad-choban-salati.jpg" alt="Green Garden Salad">
+                    <div class="dish-name">Green Garden Salad</div>
+                </div>
+                <div class="dish-price">₹180</div>
+            </div>
+            <div class="dish-description">
+                Crisp lettuce, cucumbers, and cherry tomatoes tossed in lemon vinaigrette.
+            </div>
+        </div>
+
+        <div class="service-item" data-category="juice">
+            <div class="dish-header">
+                <div class="dish-info">
+                    <img src="/image/berry-mango-smoothie.jpg" alt="Fresh Berry-Mango Juice">
+                    <div class="dish-name">Fresh Berry-Mango Juice</div>
+                </div>
+                <div class="dish-price">₹120</div>
+            </div>
+            <div class="dish-description">
+                Cold-pressed berry and mango served chilled with a hint of mint.
+            </div>
+        </div>
+
+        <div class="service-item" data-category="salad">
+            <div class="dish-header">
+                <div class="dish-info">
+                    <img src="/image/berry-smoothies.jpg" alt="Millet Power Bowl">
+                    <div class="dish-name">Millet Power Bowl</div>
+                </div>
+                <div class="dish-price">₹220</div>
+            </div>
+            <div class="dish-description">
+                Cooked millets with roasted veggies, sprouts, and tangy dressing.
+            </div>
+        </div>
+
+    
+        <div class="service-item" data-category="juice">
+            <div class="dish-header">
+                <div class="dish-info">
+                    <img src="/image/iced-cocktails-drinking-glass-with-beach-sea.jpg" alt="Orange Juice">
+                    <div class="dish-name">Orange Juice</div>
+                </div>
+                <div class="dish-price">₹100</div>
+            </div>
+            <div class="dish-description">
+                Juicy orange blended with basil and lime.
+            </div>
+        </div>
+
+        <div class="service-item" data-category="salad">
+            <div class="dish-header">
+                <div class="dish-info">
+                    <img src="/image/side-view-light-coleslaw-with-corn-lettuce-radish.jpg" alt="Sprout Mix Salad">
+                    <div class="dish-name">Sprout Mix Salad</div>
+                </div>
+                <div class="dish-price">₹160</div>
+            </div>
+            <div class="dish-description">
+                Protein-packed sprouts with onions, tomatoes, and coriander.
+            </div>
+        </div>
+
+        <div class="service-item" data-category="juice">
+            <div class="dish-header">
+                <div class="dish-info">
+                    <img src="/image/roselle-juice-ready-drink-glass.jpg" alt="Beetroot Detox Juice">
+                    <div class="dish-name">Beetroot Detox Juice</div>
+                </div>
+                <div class="dish-price">₹130</div>
+            </div>
+            <div class="dish-description">
+                Beetroot, carrot, and ginger blended for a healthy detox.
+            </div>
+        </div>
+
+        
+        <div class="service-item" data-category="salad">
+            <div class="dish-header">
+                <div class="dish-info">
+                    <img src="/image/top-view-vegan-salad-with-fresh-ingredients-plate-pepper-black-cutting-board.jpg" alt="Farm Fresh Salad">
+                    <div class="dish-name">Farm Fresh Salad</div>
+                </div>
+                <div class="dish-price">₹190</div>
+            </div>
+            <div class="dish-description">
+                Seasonal greens with carrots, radish, and homemade dressing.
+            </div>
+        </div>
+
+        <div class="service-item" data-category="juice">
+            <div class="dish-header">
+                <div class="dish-info">
+                    <img src="/image/delicious-pina-colada-cocktail.jpg" alt="Pineapple Punch">
+                    <div class="dish-name">Pineapple Punch</div>
+                </div>
+                <div class="dish-price">₹140</div>
+            </div>
+            <div class="dish-description">
+                Pineapple juice with a splash of coconut water and mint.
+            </div>
+        </div>
+
+      
+
+
+
+<div class="service-item" data-category="juice">
+            <div class="dish-header">
+                <div class="dish-info">
+                    <img src="/image/grapejuice.jpg" alt="Grape Juice">
+                    <div class="dish-name">Grape Juice</div>
+                </div>
+                <div class="dish-price">₹110</div>
+            </div>
+            <div class="dish-description">
+                Seedless grapes, water, sugar (optional), lemon juice.
+            </div>
+        </div>
+
+        <div class="service-item" data-category="salad">
+            <div class="dish-header">
+                <div class="dish-info">
+                    <img src="/image/top-view-vegetable-salad-plate-dark-red-table.jpg" alt="Paneer Toss Salad">
+                    <div class="dish-name">Paneer Toss Salad</div>
+                </div>
+                <div class="dish-price">₹210</div>
+            </div>
+            <div class="dish-description">
+                Cubes of grilled paneer tossed with bell peppers and mint yogurt sauce.
+            </div>
+        </div>
+
+        <!-- Row 4: Smoothie Items (3 items to fill the row) -->
+        <div class="service-item" data-category="smoothie">
+            <div class="dish-header">
+                <div class="dish-info">
+                    <img src="/image/slices-fruits-near-herbs-glass-with-cocktail.jpg" alt="Tropical Green Smoothie">
+                    <div class="dish-name">Tropical Green Smoothie</div>
+                </div>
+                <div class="dish-price">₹150</div>
+            </div>
+            <div class="dish-description">
+                Spinach, banana, pineapple, and coconut milk for a refreshing boost.
+            </div>
+        </div>
+
+        <div class="service-item" data-category="smoothie">
+            <div class="dish-header">
+                <div class="dish-info">
+                    <img src="/image/close-up-view-chocolate-milkshake-with-walnuts.jpg" alt="Chocolate Protein Smoothie">
+                    <div class="dish-name">Chocolate Protein Smoothie</div>
+                </div>
+                <div class="dish-price">₹170</div>
+            </div>
+            <div class="dish-description">
+                Protein powder, cocoa, almond milk, and peanut butter for post-workout recovery.
+            </div>
+        </div>
+
+        <div class="service-item" data-category="smoothie">
+            <div class="dish-header">
+                <div class="dish-info">
+                    <img src="/image/mixed-berries-with-yogurt-smoothies.jpg" alt="Berry Yogurt Smoothie">
+                    <div class="dish-name">Berry Yogurt Smoothie</div>
+                </div>
+                <div class="dish-price">₹160</div>
+            </div>
+            <div class="dish-description">
+                Mixed berries, Greek yogurt, honey, and a dash of chia seeds.
+            </div>
+        </div>
+
+<div class="service-item" data-category="smoothie">
+            <div class="dish-header">
+                <div class="dish-info">
+                    <img src="/image/high-angle-delicious-apple-drink-concept.jpg" alt="Apple-Cinnamon Smoothie">
+                    <div class="dish-name">Apple-Cinnamon Smoothie</div>
+                </div>
+                <div class="dish-price">₹260</div>
+            </div>
+            <div class="dish-description">
+                A cozy blend of apple, banana, oats, yogurt, and cinnamon
+            </div>
+        </div>
+
+        <div class="service-item" data-category="smoothie">
+            <div class="dish-header">
+                <div class="dish-info">
+                    <img src="/image/peanut butter.jpg" alt="Peanut Butter Berry Smoothie">
+                    <div class="dish-name">Peanut Butter Berry Smoothie</div>
+                </div>
+                <div class="dish-price">₹190</div>
+            </div>
+            <div class="dish-description">
+                Peanut butter, mixed berries, banana, almond milk.
+            </div>
+        </div>
+
+    </div>
+</section>
+
+ <section class="contact-hero">
+  <div id="Contact">
+        <h1>Get in Touch</h1>
+    </section>
+
+    <section class="contact-section">
+        <div class="contact-info">
+            <h2>Contact Information</h2>
+            
+            <div class="contact-item">
+                <i>📍</i> 
+                <div>
+                    <h3>Address</h3>
+                    <p>123 Farm Lane, Greenfield Village<br>City, State 12345</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <i>📞</i> 
+                <div>
+                    <h3>Phone</h3>
+                    <p>+1 (555) 123-4567</p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <i>✉️</i>
+                <div>
+                    <h3>Email</h3>
+                    <p>info@farmtofork.com</p>
+                </div>
+            </div>
+
+           
+        </div>
+
+        <form class="contact-form" action="#" method="POST"> 
+            <h2>Send Us a Feedback</h2>
+            
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" required>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required></textarea>
+            </div>
+
+            <button type="submit" class="btn1">Send Message</button>
+        </form>
+    </div>
+</div>
+  
+
+
+  <script>
+   
+
+  function filterItems(category, clickedButton) {
+    const items = document.querySelectorAll('.service-item');
+    const buttons = document.querySelectorAll('.filter-btn');
+
+    buttons.forEach(btn => btn.classList.remove('active'));
+    clickedButton.classList.add('active');
+
+    let delay = 0;
+    items.forEach((item, index) => {
+        if (category === 'all' || item.dataset.category === category) {
+            item.style.display = 'block';
+            item.style.animationDelay = `${delay}s`; 
+            delay += 0.05; 
+        } else {
+            item.style.display = 'none';
+        }
+    });
+}
+ </script>
+</body>
+
+</html>
